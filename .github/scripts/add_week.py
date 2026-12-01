@@ -28,9 +28,15 @@ def week_number(value):
     return int(value) if value.isdigit() else float("inf")
 
 
+def date_key(value):
+    """format_date 형식(2026/12/6 (일))을 정렬 키로 바꾼다"""
+    m = re.match(r"(\d+)/(\d+)/(\d+)", value)
+    return tuple(map(int, m.groups())) if m else (float("inf"),)
+
+
 def upsert_row(path, heading, header, key, fill):
     """heading 아래 표에서 key({열: 값})가 모두 같은 줄을 찾아 fill로 채운다. 없으면 붙이고, 표가 없으면 만든다.
-    줄은 강의가 처음 나온 순서, 그다음 주차 순으로 정렬한다."""
+    강의 열이 있으면 날짜순(날짜 없는 줄은 맨 뒤), 없으면 주차순으로 정렬한다."""
     lines = path.read_text().split("\n")
     start = lines.index(heading)
     end = next((k for k in range(start + 1, len(lines)) if lines[k].startswith("## ")), len(lines))
@@ -52,11 +58,12 @@ def upsert_row(path, heading, header, key, fill):
 
     w = header.index("주차")
     if "강의" in header:
-        c = header.index("강의")
+        # 강의를 번갈아 들어도 일정 표는 시간순으로 읽히게 한다
+        c, d = header.index("강의"), header.index("날짜")
         first = {}
         for r in rows:
             first.setdefault(r[c], len(first))
-        rows.sort(key=lambda r: (first[r[c]], week_number(r[w])))
+        rows.sort(key=lambda r: (date_key(r[d]), first[r[c]], week_number(r[w])))
     else:
         rows.sort(key=lambda r: week_number(r[w]))
     lines[i + 2:j] = [join_row(r) for r in rows]
