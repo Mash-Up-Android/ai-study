@@ -74,3 +74,4 @@ GitHub **Actions → 주차 추가 → Run workflow**에서 강의, 주차, 범�
 | --- | ---------------------------------------------- |
 | 이재성 | [@JaesungLeee](https://github.com/JaesungLeee) |
 | 전희훈 | [@citytexi](https://github.com/citytexi)       |
+| 전계원 | [@JeonK1](https://github.com/JeonK1)           |
