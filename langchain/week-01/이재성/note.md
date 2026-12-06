@@ -87,6 +87,12 @@
 
 ## 🛠 실습
 
-- 링크: `practice/이재성/<주제>`
-- 한 줄 요약:
+- 링크: [JaesungLeee/ai-chatbot-lecture](https://github.com/JaesungLeee/ai-chatbot-lecture)
+- 관련 커밋
+  - [`a8777b2`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/a8777b2) Add project docs and Korean comments to models, schemas, services
+  - [`3987ef3`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/3987ef3) Add Korean comments on Tool Calling usage in llm_use
+  - [`b053bf0`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/b053bf0) Switch chat router to LangChain classifier and general response
+  - [`5e4aa0e`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/5e4aa0e) Add LLM calling and query pipeline docs, switch classifier to gpt-5
+  - [`cab1fbf`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/cab1fbf) Add Action pipeline docs and reorganize docs into llm/ and query/
+- 한 줄 요약: 생각보다 재밌네?
 - 막혔던 점 / 배운 점:
