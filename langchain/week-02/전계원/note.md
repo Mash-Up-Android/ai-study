@@ -46,7 +46,7 @@
 - 
 
 ## 🛠 실습
-- 링크: `practice/전계원/<주제>`
+- 링크: <거의 실습 코드 그대로라서 패스>
 - 한 줄 요약:
 - 막혔던 점 / 배운 점
   1) llama 서버 실행시 'This overrun could potentially allow a malicious user to gain control of this application.: CUDA error' 오류 발생
