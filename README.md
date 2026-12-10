@@ -49,6 +49,7 @@ ai-study/
 | --- | --- | --- | --- |
 | 2026/11/29 (일) | AI Agent | 1 | 섹션 1 ~ 4 (오리엔테이션 ~ Second Brain) |
 | 2026/12/6 (일) | LangChain | 1 | 섹션 1. LangChain을 통한 AI Agent 개발 (5강 QUERY_ACTION 작업까지) |
+| 2026/12/13 (일) | LangChain | 2 | 섹션 1 9강 |
 
 ## 주차 추가
 
