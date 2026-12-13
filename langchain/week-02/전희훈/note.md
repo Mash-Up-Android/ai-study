@@ -71,6 +71,15 @@
 - 
 
 ## 🛠 실습
-- 링크: `practice/전희훈/<주제>`
-- 한 줄 요약:
+- 링크: -
+- 한 줄 요약: rag 더 공부해야할듯
 - 막혔던 점 / 배운 점:
+
+### 막혔던 점
+- ollama model run 시킬 때 모델 없어서 막히는 현상
+	- ollama pull bge-m3
+
+### 배운 점
+- 강의를 듣고 사내에서 DGX Spark + Qwen3.8-Flash-Next-FP4-Local 조합으로 로컬 LLM 서빙해둔거 왜 하는지 이제 이해를 조금 한 느낌
+
+- LangChain 핵심 기능을 통해 왜 써야하는지 조금이라도 더 와닿았음
