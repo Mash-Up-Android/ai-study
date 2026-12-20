@@ -48,6 +48,11 @@
 
 ## 🛠 실습
 
-- 링크: `practice/이재성/<주제>`
+- 링크: [JaesungLeee/ai-chatbot-lecture](https://github.com/JaesungLeee/ai-chatbot-lecture)
+- 관련 커밋
+  - [`ed2badd`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/ed2badd) Route chat requests through LangGraph and log node state
+  - [`3b5e0b5`](https://github.com/JaesungLeee/ai-chatbot-lecture/commit/3b5e0b5) Compile chat graph with checkpointer and pass thread_id
 - 한 줄 요약:
 - 막혔던 점 / 배운 점:
+  - 코루틴 내부 상태머신 로직을 직접 구현해야 하는 것과 비슷한 수준의 복잡도를 느꼈음
+  - 단순히 워크플로우를 그래프화시키는 거였다면 그냥 그랬을 것 같은데, CheckPointer가 들어오면서 필요성을 느꼈음
