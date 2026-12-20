@@ -51,6 +51,7 @@ ai-study/
 | 2026/12/6 (일) | LangChain | 1 | 섹션 1. LangChain을 통한 AI Agent 개발 (5강 QUERY_ACTION 작업까지) |
 | 2026/12/13 (일) | LangChain | 2 | 섹션 1 9강 |
 | 2026/12/20 (일) | LangChain | 3 | 섹션 2. LangGraph를 통한 워크플로우 고도화 (15강 CheckPointer 적용까지) |
+| 2026/12/27 (일) | LangChain | 4 | 섹션 3. LangSmith와 모니터링 시스템 |
 
 ## 주차 추가
 
