@@ -52,6 +52,7 @@ ai-study/
 | 2026/12/13 (일) | LangChain | 2 | 섹션 1 9강 |
 | 2026/12/20 (일) | LangChain | 3 | 섹션 2. LangGraph를 통한 워크플로우 고도화 (15강 CheckPointer 적용까지) |
 | 2026/12/27 (일) | LangChain | 4 | 섹션 3. LangSmith와 모니터링 시스템 |
+| 2027/1/3 (일) | AI Agent | 2 | 섹션 7 Loop Engineering |
 
 ## 주차 추가
 
