@@ -1,0 +1,36 @@
+name: Discussion 강의 라벨
+
+on:
+  discussion:
+    types: [created]
+
+permissions:
+  discussions: write
+  issues: read
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 질문 폼의 강의 항목으로 라벨 추가
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DISCUSSION_ID: ${{ github.event.discussion.node_id }}
+          BODY: ${{ github.event.discussion.body }}
+        run: |
+          # "### 강의" 제목 다음에 처음 나오는 값
+          course=$(awk '{ sub(/\r$/, "") } found && NF { print; exit } $0 == "### 강의" { found = 1 }' <<< "$BODY")
+          # 강의를 추가하면 질문 폼 선택지, 라벨과 함께 여기에도 넣는다
+          case "$course" in
+            "AI Agent" | "LangChain") ;;
+            *) echo "강의 항목이 없어 건너뜀"; exit 0 ;;
+          esac
+
+          label_id=$(gh api "repos/$REPO/labels/${course// /%20}" --jq .node_id)
+          gh api graphql -f discussion="$DISCUSSION_ID" -f label="$label_id" -f query='
+            mutation($discussion: ID!, $label: ID!) {
+              addLabelsToLabelable(input: {labelableId: $discussion, labelIds: [$label]}) {
+                clientMutationId
+              }
+            }'
