@@ -19,7 +19,7 @@
 ## 질문 (Discussions)
 
 - [Q&A 카테고리](https://github.com/Mash-Up-Android/ai-study/discussions/categories/q-a)에서 **New discussion**을 누르면 강의·주차·질문을 입력하는 폼이 나온다.
-- 제목은 `[AI Agent W01] 질문 요약` 형식으로 쓴다.
+- 제목에는 질문 요약만 쓴다. 폼에서 고른 강의가 라벨로 자동으로 붙어 강의별로 모아 볼 수 있다.
 - 답을 찾으면 도움이 된 댓글을 **Mark as answer**로 채택한다. 모임에서 결론이 나면 진행자가 채택한다.
 - 채택되지 않은 질문은 다음 모임에서 다시 본다.
 

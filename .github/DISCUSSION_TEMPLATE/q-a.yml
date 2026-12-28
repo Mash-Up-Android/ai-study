@@ -1,9 +1,8 @@
-title: "[강의 W00] "
 body:
   - type: markdown
     attributes:
       value: |
-        제목은 `[AI Agent W01] 질문 요약`처럼 강의와 주차를 앞에 붙여 주세요.
+        제목에는 질문 요약만 적어 주세요. 아래에서 고른 강의로 라벨이 자동으로 붙습니다.
         답을 찾으면 도움이 된 댓글을 **Mark as answer**로 채택합니다.
   - type: dropdown
     id: course
